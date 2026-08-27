@@ -34,6 +34,7 @@ Standalone crates and tools developed alongside the emulator:
 - **[Coppersynth](https://github.com/CopperlineHQ/Coppersynth)** - SoundFont-based 16-part MIDI synthesizer with MT-32 control translation, used for built-in MIDI playback.
 - **[mt32-rs](https://github.com/CopperlineHQ/mt32-rs)** - Pure Rust Roland MT-32 synthesis engine ported from Munt for accurate sound module emulation when using MT-32 ROMs.
 - **[plmpeg-rs](https://github.com/CopperlineHQ/plmpeg-rs)** - Lightweight pure-Rust streaming MPEG-1 video decoder, built for emulator media paths and CD32 FMV support.
+- **[copperline-plugin-cpldicy](https://github.com/CopperlineHQ/copperline-plugin-cpldicy)** - WebAssembly Zorro expansion plugin emulating the CPLDIcy I2C interface, serving as a reference implementation for Copperline plugins.
 - **[retro32-term](https://github.com/CopperlineHQ/retro32-term)** - Lightweight Amiga ANSI terminal on a bootable floppy image, built for connecting to BBSes over serial or telnet bridges.
 - **[copperline.github.io](https://github.com/CopperlineHQ/copperline.github.io)** - Source code for the [copperline.dev](https://copperline.dev/) website.
 
