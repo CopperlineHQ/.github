@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://copperline.dev/">Website</a> |
-  <a href="https://copperline.dev/try/">Run it in your browser</a> |
+  <a href="https://copperline.dev/try/">Run in Browser</a> |
   <a href="https://discord.gg/HDTjt3tYAC">Discord</a> |
   <a href="https://www.patreon.com/cw/Copperline">Patreon</a>
 </p>
@@ -18,48 +18,27 @@
     width="720"></a>
 </p>
 
-Copperline is an Amiga emulator written in Rust: cycle-driven, covering
-OCS, ECS, and AGA, with machine profiles from the A500 to the A4000,
-CDTV, and CD32. It boots out of the box with no ROMs required, runs on
-the desktop and in the browser, and comes with a debugger, a control
-protocol for scripting, and headless deterministic runs for testing.
-Everything lives in the main repository:
+Copperline is an Amiga emulator written in Rust. It supports OCS, ECS, and AGA chipsets across standard Commodore Amiga machine profiles, from the A500 through the A4000, CDTV, and CD32.
 
-## [Copperline](https://github.com/CopperlineHQ/Copperline) -- the emulator
+The emulator runs on desktop platforms and in the browser via WebAssembly. It includes bundled AROS ROMs so it can boot out of the box without requiring proprietary Kickstart ROMs, and features an integrated debugger, scripting controls, and headless test harnesses.
 
-The main event. Start here for releases, documentation, issues, and the
-source. The [website](https://copperline.dev/) has user guides and a
-[browser build](https://copperline.dev/try/) you can try without
-installing anything.
+## Repositories
 
-## The supporting cast
+### [Copperline](https://github.com/CopperlineHQ/Copperline)
+The primary emulator repository. Contains the core emulation engine, native desktop and WebAssembly front-ends, debugger, documentation, and release downloads.
 
-Pieces of Copperline that grew into libraries of their own. Each was
-written for the emulator but stands alone, in pure safe Rust:
+### Libraries and Tools
+Standalone crates and tools developed alongside the emulator:
 
-- **[Coppersynth](https://github.com/CopperlineHQ/Coppersynth)** -- a
-  General MIDI sound module with the habits of a Roland Sound Canvas: a
-  sixteen-part SoundFont synthesizer with an MT-32 translation layer in
-  front. Copperline's built-in MIDI output.
-- **[mt32-rs](https://github.com/CopperlineHQ/mt32-rs)** -- Roland
-  MT-32 sound module emulation, a port of Munt's synthesis engine that
-  renders bit-identically to the original. For when you have the real
-  ROMs and want the real thing.
-- **[FluxBridge](https://github.com/CopperlineHQ/FluxBridge)** -- use a
-  real floppy drive as an emulated machine's drive, over Greaseweazle
-  and friends. The emulator asks for tracks; FluxBridge hands back
-  decoded MFM revolutions.
-- **[retro32-term](https://github.com/CopperlineHQ/retro32-term)** -- an
-  Amiga ANSI terminal emulator on a bootable floppy, built for dialling
-  BBSes from Copperline's browser build (or any Amiga with a serial
-  connection).
-- **[copperline.github.io](https://github.com/CopperlineHQ/copperline.github.io)**
-  -- the source for [copperline.dev](https://copperline.dev/).
+- **[FluxBridge](https://github.com/CopperlineHQ/FluxBridge)** - Rust library for reading and writing physical floppy disks using Greaseweazle, DrawBridge, and SuperCard Pro hardware interfaces.
+- **[Coppersynth](https://github.com/CopperlineHQ/Coppersynth)** - SoundFont-based 16-part MIDI synthesizer with MT-32 control translation, used for built-in MIDI playback.
+- **[mt32-rs](https://github.com/CopperlineHQ/mt32-rs)** - Pure Rust Roland MT-32 synthesis engine ported from Munt for accurate sound module emulation when using MT-32 ROMs.
+- **[plmpeg-rs](https://github.com/CopperlineHQ/plmpeg-rs)** - Lightweight pure-Rust streaming MPEG-1 video decoder, built for emulator media paths and CD32 FMV support.
+- **[retro32-term](https://github.com/CopperlineHQ/retro32-term)** - Lightweight Amiga ANSI terminal on a bootable floppy image, built for connecting to BBSes over serial or telnet bridges.
+- **[copperline.github.io](https://github.com/CopperlineHQ/copperline.github.io)** - Source code for the [copperline.dev](https://copperline.dev/) website.
 
-## Get involved
+## Community & Contributing
 
-The [Discord](https://discord.gg/HDTjt3tYAC) is where development, bug
-hunting, and general Amiga talk happen -- bug reports are welcome there
-or on the [issue tracker](https://github.com/CopperlineHQ/Copperline/issues).
-If Copperline is useful to you and you would like to support its
-development, there is a [Patreon](https://www.patreon.com/cw/Copperline).
+- **Discord:** Join the [Discord server](https://discord.gg/HDTjt3tYAC) to follow development, ask questions, or chat about Amiga emulation.
+- **Issues:** Bug reports and feature suggestions are tracked on the [Copperline issue tracker](https://github.com/CopperlineHQ/Copperline/issues).
+- **Support:** If you find Copperline useful and want to help support development, visit the project [Patreon](https://www.patreon.com/cw/Copperline).
